@@ -1,0 +1,61 @@
+---
+name: shuangwen-writing-lab
+description: Write, revise, and review Chinese shuangwen stories using separate plot and behavior reviews, preserving drafts and evidence-backed writing lessons.
+---
+
+# Shuangwen writing lab
+
+Read `lab.json`, `writeTech.md`, and `rules.md` beside this file. Resolve all
+relative paths against this skill directory. Use the configured `workspace`
+for persistent runs and learning; create it on first use if writable.
+
+## Portable configuration
+
+The bundled references were imported from the supplied OpenClaw template.
+This section supersedes their host, path, integration, and runtime assumptions:
+
+- Use `workspace/drafts/runs/<unique-run-id>/` for every run, including places
+  the references abbreviate as `runs/`. Use `workspace/learning/` for ledgers
+  and `workspace/techniques/` for the candidate catalog. All workspace paths resolve against this lab directory; use
+  `lab.json.workspace` consistently if a different workspace is configured.
+- Retrieve only sources configured in `lab.json.sources`, plus sources explicitly
+  supplied for the task. Empty sources means local guidance only. Do not probe
+  legacy host paths, nodes, corpora, databases, or production repositories.
+- `role_map`, when configured, supplies the canonical role mapping. Otherwise
+  preserve user/source names and record a consistent cast table in the brief.
+  A configured but unreadable mapping is an error to report, not permission to
+  invent one. Portrait, voice and publication integrations are optional.
+- Use available execution tools. Separate writer/reviewer contexts only when
+  permitted; otherwise label reviews as same-context editorial passes. No
+  OpenClaw runtime or named agent is required.
+- Slack, publication, Git pushes, external writes and artifact relay require
+  a user request covering that action. Configuration alone does not authorize
+  sending messages. Do not launch integrations as part of local writing.
+- Historical examples, source counts and calibration claims in `writeTech.md`
+  describe the imported template, not verified local data or approved lessons.
+  Use no default duration or character-count target.
+
+## Workflow
+
+Use [the template workflow](references/template-workflow.md) for detailed
+editorial procedures, subject to the portable configuration above.
+
+1. Record the brief, constraints, cast, source provenance and prompt hashes in
+   a new run's `brief.md`, `sources.md`, and `manifest.json`.
+2. Retrieve a few relevant sources, local techniques and approved rules. Read
+   [writer](references/writer.txt) and [plot reviewer](references/reviewer.txt).
+   Draft, review, and make at most two plot revisions; preserve each version.
+3. Save the strongest plot as `plot_locked.md` with its hash. Apply the writer's
+   behavior pass and [behavior reviewer](references/behavior-reviewer.txt),
+   with at most two revisions. Preserve event order, relationships and payoff.
+   Report the two 100-point scores separately; never average them.
+4. Compare versions, verify saved artifacts and select the best supported draft.
+   Record limitations and evidence in `comparison.md` and `report.md`.
+5. Append evidence-backed candidate lessons, keeping approval and validation
+   separate. Follow [candidate catalog](references/candidate-catalog.md) to
+   prepare reviewable evidence. Promote lessons only on an explicit decision.
+
+For later feedback use [multi-day review](references/multi-day-review.md).
+Only for requested deliveries read [Slack review](references/slack-rule-review.md)
+or [artifact relay](references/artifact-relay.md). Use
+[the knowledge contract](references/knowledge.md) for local structured evidence.

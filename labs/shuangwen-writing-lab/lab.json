@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "id": "shuangwen-writing-lab",
+  "type": "shuangwen",
+  "title": "爽文写作实验室",
+  "workspace": "workspace",
+  "sources": [],
+  "role_map": null,
+  "template_sha256": "ff1d17862de1a6720a775222bef71bbdabc37d8990e8bc064666e5589157c591"
+}

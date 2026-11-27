@@ -1,0 +1,11 @@
+1. use the template base: template/writingLabTemplate.tar.gz
+
+2. create a scalable structure which can support writing-labs with different types. For example, shuangwen-writing-lab, bainingbing-writing-lab, technology-writing-lab, office-writing-lab
+
+ 2.1 each writing lab will have a deploayble skill installer, similar to shuangwen-writing-lab skill
+ 2.2 each writing lab will have its own writeTech.md, and accumulated knowledge and support rules. Everything is similar to the shuangwei-writing-lab
+ 2.3 the knowledge database can be defined to associate with other data points that will help with the specific writing lab.
+
+
+3. Create a guideline for this in the root of this repo.  
+4. create a shuangwen-writing-lab under this repo using the template
