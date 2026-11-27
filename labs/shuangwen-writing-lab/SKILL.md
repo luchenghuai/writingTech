@@ -21,8 +21,11 @@ This section supersedes their host, path, integration, and runtime assumptions:
 - Retrieve only sources configured in `lab.json.sources`, plus sources explicitly
   supplied for the task. Empty sources means local guidance only. Do not probe
   legacy host paths, nodes, corpora, databases, or production repositories.
-- `role_map`, when configured, supplies the canonical role mapping. Otherwise
-  preserve user/source names and record a consistent cast table in the brief.
+- `role_map` defaults to
+  `~/src_code/dockerCopy/seedanceApi/novel/roleMap/roleMap.yaml`. Expand `~`
+  under the execution host’s user account and read this canonical role mapping
+  before drafting. An explicit `lab.json.role_map` override takes precedence;
+  set it to `null` to preserve user/source names and use the brief’s cast table.
   A configured but unreadable mapping is an error to report, not permission to
   invent one. Portrait, voice and publication integrations are optional.
 - Use available execution tools. Separate writer/reviewer contexts only when

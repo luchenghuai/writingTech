@@ -3,7 +3,9 @@
 `lab.json` schema version 1 identifies one lab. `workspace` and `role_map` paths
 are resolved relative to the lab, after expanding `~`; absolute paths are allowed
 for intentionally external storage. The default workspace stays lab-local.
-`role_map: null` means use the brief's cast. `sources` is an explicit registry:
+`role_map` defaults to `~/src_code/dockerCopy/seedanceApi/novel/roleMap/roleMap.yaml`
+in this lab. Expand `~` on the execution host before reading it. An explicit
+configuration override takes precedence; `role_map: null` means use the brief's cast. `sources` is an explicit registry:
 
 ```json
 {"id":"examples","kind":"sqlite","location":"/absolute/path/examples.db","purpose":"Find comparable causal reversals"}

@@ -79,8 +79,10 @@ For each new lab:
 1. Define its audience, deliverables, style, evidence requirements and review
    rubric in its own `writeTech.md`, `rules.md` and optional prompt references.
    A new lab starts with no accumulated techniques or approved lessons.
-2. Register relevant data sources in `lab.json.sources`. Set optional role_map
-   only for labs requiring a canonical cast. Keep secrets out of configuration.
+2. Register relevant data sources in `lab.json.sources`. Both included fiction labs default `role_map` to
+   `~/src_code/dockerCopy/seedanceApi/novel/roleMap/roleMap.yaml`. Expand `~` on
+   the execution host; override the path or set it to `null` to use the brief’s
+   cast. New generic labs have no role map by default. Keep secrets out of configuration.
 3. Use the [knowledge contract](labs/shuangwen-writing-lab/references/knowledge.md)
    copied into each lab to link lessons to source excerpts, runs, entities,
    claims and audience observations. Custom types/relations need no table changes.
@@ -105,7 +107,8 @@ runtime-specific delegation and automatic integration behavior. Read that
 entrypoint before using the imported prompts. Historical database counts and
 source-specific observations are imported claims, not locally verified data.
 
-No external corpora, existing approved lessons or character map were supplied.
+No external corpora or existing approved lessons were supplied. The character
+map is referenced through the configured default path and is not bundled.
 The new learning workspace begins empty; the imported writing guidance is kept
 separate from approved rules. The shuangwen workflow preserves the template's
 plot-first and behavior-second reviews with independent scores and bounded

@@ -5,7 +5,7 @@
   "title": "白凝冰第一人称写作实验室",
   "workspace": "workspace",
   "sources": [],
-  "role_map": null,
+  "role_map": "~/src_code/dockerCopy/seedanceApi/novel/roleMap/roleMap.yaml",
   "narrator": {
     "name": "白凝冰",
     "person": "first",
