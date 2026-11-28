@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "id": "longnovel-writing-lab",
+  "type": "long-novel",
+  "title": "longNovel-writing-lab",
+  "workspace": "workspace",
+  "sources": [],
+  "role_map": null
+}

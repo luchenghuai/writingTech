@@ -74,6 +74,13 @@ shuangwen assumptions. The repository includes shuangwen-writing-lab and baining
 The latter uses 白凝冰 as the female protagonist (女主) and first-person narrator
 “我”, with its own viewpoint rules, prompts, techniques and learning workspace.
 It was created from the template; historical examples remain reference material.
+The `longnovel-writing-lab` lab (display title `longNovel-writing-lab`) is created
+with the shared `create` scaffold for long-form novels. It has its own workspace,
+chapter/arc continuity guidance and empty learning state; no other lab's domain
+rules or approved lessons are inherited. IDs and folder names use lowercase as
+required by the template tooling. Validate it with
+`python3 scripts/lab.py validate labs/longnovel-writing-lab`.
+
 For each new lab:
 
 1. Define its audience, deliverables, style, evidence requirements and review
